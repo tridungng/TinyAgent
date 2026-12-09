@@ -10,6 +10,13 @@ class Response:
     tool_call: dict | None = None
     metadata: dict | None = None
 
+class Step:
+    thought: str | None = None
+    action: dict | None = None
+    observation: str | None = None
+    answer: str | None = None
+    metadata: dict | None = None
+
 class LLM:
     def __init__(
         self,
