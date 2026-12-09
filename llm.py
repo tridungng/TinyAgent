@@ -43,11 +43,11 @@ class Trajectory:
 
 class LLM:
     def __init__(
-        self,
-        model: str,
-        base_url: str = "http://localhost:11434/v1",
-        api_key: str = "no_key",
-        think: bool = False,
+            self,
+            model: str,
+            base_url: str = "http://localhost:11434/v1",
+            api_key: str = "no_key",
+            think: bool = False,
     ):
         self.model = model
         self.base_url = base_url
